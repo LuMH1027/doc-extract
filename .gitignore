@@ -1,0 +1,71 @@
+# ---- Large model/checkpoint files ----
+*.pt
+*.pth
+*.bin
+*.onnx
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.pb
+*.weights
+*.gguf
+*.tflite
+
+# ---- Large data / package artifacts ----
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+
+# ---- Runtime outputs ----
+output/
+logs/
+tmp/
+temp/
+cache/
+
+# ---- Python caches / virtual env ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- OS / editor files ----
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ---- Secrets / credentials ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+credentials.json
+secrets.json
+secret*.json
+token*.json
